@@ -1,0 +1,331 @@
+# ==========================================
+# PYTHON DATA TYPES - COMPLETE PRACTICE CODE
+# ==========================================
+
+print("=" * 50)
+print("       PYTHON DATA TYPES PROGRAM")
+print("=" * 50)
+
+# ------------------------------------------
+# 1. INTEGER (int)
+# ------------------------------------------
+
+age = 20
+marks = 95
+negative = -100
+
+print("\n1. INTEGER")
+print("Age:", age)
+print("Marks:", marks)
+print("Negative Number:", negative)
+print("Type:", type(age))
+
+print("Addition:", age + marks)
+print("Subtraction:", marks - age)
+print("Multiplication:", age * 2)
+print("Division:", marks / age)
+
+# ------------------------------------------
+# 2. FLOAT
+# ------------------------------------------
+
+height = 5.8
+price = 199.99
+
+print("\n2. FLOAT")
+print("Height:", height)
+print("Price:", price)
+print("Type:", type(height))
+
+print("Addition:", height + price)
+print("Rounded Price:", round(price))
+print("Square:", height ** 2)
+
+# ------------------------------------------
+# 3. COMPLEX
+# ------------------------------------------
+
+num1 = 4 + 3j
+num2 = 2 + 5j
+
+print("\n3. COMPLEX")
+print("Number 1:", num1)
+print("Number 2:", num2)
+print("Addition:", num1 + num2)
+print("Type:", type(num1))
+
+# ------------------------------------------
+# 4. STRING
+# ------------------------------------------
+
+name = "Sarita"
+course = "Python Programming"
+
+print("\n4. STRING")
+print("Name:", name)
+print("Course:", course)
+print("Type:", type(name))
+
+print("Upper:", name.upper())
+print("Lower:", name.lower())
+print("Length:", len(course))
+print("First Character:", name[0])
+print("Last Character:", name[-1])
+
+print("Slice:", course[0:6])
+
+sentence = "I am learning Python."
+
+print("Replace:", sentence.replace("Python", "Data Science"))
+print("Split:", sentence.split())
+print("Count:", sentence.count("a"))
+
+# ------------------------------------------
+# 5. BOOLEAN
+# ------------------------------------------
+
+is_student = True
+is_pass = False
+
+print("\n5. BOOLEAN")
+print(is_student)
+print(is_pass)
+print(type(is_student))
+
+print("AND:", is_student and is_pass)
+print("OR:", is_student or is_pass)
+print("NOT:", not is_student)
+
+# ------------------------------------------
+# 6. LIST
+# ------------------------------------------
+
+fruits = ["Apple", "Banana", "Mango", "Orange"]
+
+print("\n6. LIST")
+print(fruits)
+print(type(fruits))
+
+fruits.append("Grapes")
+print("Append:", fruits)
+
+fruits.insert(1, "Kiwi")
+print("Insert:", fruits)
+
+fruits.remove("Banana")
+print("Remove:", fruits)
+
+fruits.sort()
+print("Sorted:", fruits)
+
+fruits.reverse()
+print("Reverse:", fruits)
+
+print("Length:", len(fruits))
+
+print("Looping List")
+for fruit in fruits:
+    print(fruit)
+
+# ------------------------------------------
+# 7. TUPLE
+# ------------------------------------------
+
+colors = ("Red", "Blue", "Green", "Black")
+
+print("\n7. TUPLE")
+print(colors)
+print(type(colors))
+
+print("First Color:", colors[0])
+print("Last Color:", colors[-1])
+print("Count:", colors.count("Blue"))
+
+for color in colors:
+    print(color)
+
+# ------------------------------------------
+# 8. SET
+# ------------------------------------------
+
+numbers = {10, 20, 30, 40, 50}
+
+print("\n8. SET")
+print(numbers)
+print(type(numbers))
+
+numbers.add(60)
+print("After Add:", numbers)
+
+numbers.remove(20)
+print("After Remove:", numbers)
+
+another_set = {40, 50, 70, 80}
+
+print("Union:", numbers.union(another_set))
+print("Intersection:", numbers.intersection(another_set))
+print("Difference:", numbers.difference(another_set))
+
+# ------------------------------------------
+# 9. DICTIONARY
+# ------------------------------------------
+
+student = {
+    "Name": "Sarita",
+    "Age": 20,
+    "Course": "Python",
+    "Marks": 95
+}
+
+print("\n9. DICTIONARY")
+print(student)
+print(type(student))
+
+print("Name:", student["Name"])
+print("Age:", student["Age"])
+
+student["City"] = "Delhi"
+
+print("Updated Dictionary")
+print(student)
+
+print("\nDictionary Keys")
+for key in student:
+    print(key)
+
+print("\nDictionary Values")
+for value in student.values():
+    print(value)
+
+print("\nDictionary Items")
+for key, value in student.items():
+    print(key, ":", value)
+
+# ------------------------------------------
+# 10. RANGE
+# ------------------------------------------
+
+print("\n10. RANGE")
+
+for i in range(1, 11):
+    print(i, end=" ")
+
+print()
+
+# ------------------------------------------
+# 11. BYTES
+# ------------------------------------------
+
+data = bytes([65, 66, 67, 68])
+
+print("\n11. BYTES")
+print(data)
+print(type(data))
+
+for item in data:
+    print(item)
+
+# ------------------------------------------
+# 12. BYTEARRAY
+# ------------------------------------------
+
+arr = bytearray([10, 20, 30])
+
+print("\n12. BYTEARRAY")
+print(arr)
+
+arr[0] = 100
+
+print("Modified:", arr)
+
+# ------------------------------------------
+# 13. NONE TYPE
+# ------------------------------------------
+
+value = None
+
+print("\n13. NONE")
+print(value)
+print(type(value))
+
+# ------------------------------------------
+# TYPE CONVERSION
+# ------------------------------------------
+
+print("\nTYPE CONVERSION")
+
+a = "100"
+b = int(a)
+
+print(a, type(a))
+print(b, type(b))
+
+x = 25
+y = float(x)
+
+print(x, type(x))
+print(y, type(y))
+
+z = str(500)
+
+print(z, type(z))
+
+# ------------------------------------------
+# USER INPUT
+# ------------------------------------------
+
+print("\nUSER INPUT")
+
+user_name = input("Enter your name: ")
+user_age = int(input("Enter your age: "))
+user_height = float(input("Enter your height: "))
+
+print("\nYour Details")
+print("Name:", user_name)
+print("Age:", user_age)
+print("Height:", user_height)
+
+# ------------------------------------------
+# CHECK DATA TYPES
+# ------------------------------------------
+
+print("\nCHECK DATA TYPES")
+
+values = [
+    10,
+    20.5,
+    "Python",
+    True,
+    [1, 2, 3],
+    (4, 5, 6),
+    {7, 8, 9},
+    {"A": 1},
+    None,
+    3 + 4j
+]
+
+for value in values:
+    print(value, "------>", type(value))
+
+# ------------------------------------------
+# SUMMARY
+# ------------------------------------------
+
+print("\nSUMMARY OF DATA TYPES")
+
+print("Integer :", type(10))
+print("Float   :", type(10.5))
+print("Complex :", type(5 + 6j))
+print("String  :", type("Hello"))
+print("Boolean :", type(True))
+print("List    :", type([1,2,3]))
+print("Tuple   :", type((1,2,3)))
+print("Set     :", type({1,2,3}))
+print("Dictionary:", type({"a":1}))
+print("Range   :", type(range(5)))
+print("Bytes   :", type(bytes([1,2])))
+print("Bytearray:", type(bytearray([1,2])))
+print("None    :", type(None))
+
+print("\nProgram Finished Successfully!")
+print("=" * 50)
